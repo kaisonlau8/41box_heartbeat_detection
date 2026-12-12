@@ -1,11 +1,5 @@
 [
   {
-    "timestamp": "2026-06-10T22:42:58.090Z",
-    "status": "up",
-    "responseTime": 130,
-    "code": 200
-  },
-  {
     "timestamp": "2026-06-10T23:17:32.477Z",
     "status": "up",
     "responseTime": 125,
@@ -11997,6 +11991,12 @@
     "timestamp": "2026-12-11T11:43:59.181Z",
     "status": "up",
     "responseTime": 122,
+    "code": 200
+  },
+  {
+    "timestamp": "2026-12-12T04:33:43.041Z",
+    "status": "up",
+    "responseTime": 128,
     "code": 200
   }
 ]
